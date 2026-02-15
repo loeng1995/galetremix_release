@@ -11,9 +11,9 @@
       "type": "SINGLE",
       "filters": [],
       "attributes": [],
-      "versionCode": 9,
-      "versionName": "2.1.6-beta-9",
-      "outputFile": "GaletRemix-2.1.6-beta-9-release.apk"
+      "versionCode": 12,
+      "versionName": "2.1.9-beta-12",
+      "outputFile": "GaletRemix-2.1.9-beta-12-release.apk"
     }
   ],
   "elementType": "File",
@@ -22,14 +22,14 @@
       "minApi": 28,
       "maxApi": 30,
       "baselineProfiles": [
-        "baselineProfiles/1/GaletRemix-2.1.6-beta-9-release.dm"
+        "baselineProfiles/1/GaletRemix-2.1.9-beta-12-release.dm"
       ]
     },
     {
       "minApi": 31,
       "maxApi": 2147483647,
       "baselineProfiles": [
-        "baselineProfiles/0/GaletRemix-2.1.6-beta-9-release.dm"
+        "baselineProfiles/0/GaletRemix-2.1.9-beta-12-release.dm"
       ]
     }
   ],
